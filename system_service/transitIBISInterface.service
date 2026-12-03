@@ -1,0 +1,18 @@
+[Unit]
+Description=Transit APC PCS - IBIS-IP VDV Interface
+After=network.target transit.service
+Wants=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/home/transitIBISInterface
+ExecStart=/home/transitIBISInterface/transitIBISInterface
+Restart=always
+RestartSec=10
+StandardOutput=syslog
+StandardError=syslog
+SyslogIdentifier=transitIBISInterface
+
+[Install]
+WantedBy=multi-user.target

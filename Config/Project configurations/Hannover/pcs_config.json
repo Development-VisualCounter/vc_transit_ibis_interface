@@ -1,0 +1,65 @@
+{
+  "PCS_CONFIG_VERSION": "1.0",
+  "PCS": {
+    "PCS01_C1": {
+      "ip_forth_octet": 52,
+      "door_number": 1,
+      "door_id": "1",
+      "profile": "wide_door"
+    },
+    "PCS02_C1": {
+      "ip_forth_octet": 10,
+      "door_number": 10,
+      "door_id": "10",
+      "profile": "wide_door"
+    },
+    "PCS01_S1": {
+      "ip_forth_octet": 2,
+      "door_number": 2,
+      "door_id": "2",
+      "profile": "wide_door"
+    },
+    "PCS02_S1": {
+      "ip_forth_octet": 9,
+      "door_number": 9,
+      "door_id": "9",
+      "profile": "wide_door"
+    },
+    "PCS01_S2": {
+      "ip_forth_octet": 3,
+      "door_number": 3,
+      "door_id": "3",
+      "profile": "wide_door"
+    },
+    "PCS02_S2": {
+      "ip_forth_octet": 8,
+      "door_number": 8,
+      "door_id": "8",
+      "profile": "wide_door"
+    },
+    "PCS01_S3": {
+      "ip_forth_octet": 4,
+      "door_number": 4,
+      "door_id": "4",
+      "profile": "wide_door"
+    },
+    "PCS02_S3": {
+      "ip_forth_octet": 7,
+      "door_number": 7,
+      "door_id": "7",
+      "profile": "wide_door"
+    },
+    "PCS01_C2": {
+      "ip_forth_octet": 5,
+      "door_number": 5,
+      "door_id": "5",
+      "profile": "wide_door"
+    },
+    "PCS02_C2": {
+      "ip_forth_octet": 6,
+      "door_number": 6,
+      "door_id": "6",
+      "profile": "wide_door"
+    }
+  }
+}
