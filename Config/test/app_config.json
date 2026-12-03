@@ -1,0 +1,35 @@
+{
+  "APP_CONFIG_VERSION": "00.00",
+  "project_name": "Hannover APC PCS",
+  "vdv_version": "2.1",
+  "log_level": 5,
+
+  "counting_approach": "per_stop_reset",
+
+  "subscription": {
+    "notification_trigger": "door_close",
+    "notification_interval_secs": 5
+  },
+
+  "ibis_ip": {
+    "http_port": 8080,
+    "device_name": "APC",
+    "manufacturer": "VisualCounter",
+    "device_class": "APC",
+    "web_interface_address": "",
+    "gnss_multicast": "224.85.85.85",
+    "gnss_port": 6004,
+    "sntp_override": "192.168.16.91:123"
+  },
+
+  "ftp_upload": {
+    "enabled": true,
+    "url": "192.168.4.60",
+    "port": 22,
+    "user": "vc_operational",
+    "pwd": "b47g|_W1f0e!",
+    "dest_path": "/logs",
+    "timeout_secs": 30,
+    "delay_secs": 1
+  }
+}

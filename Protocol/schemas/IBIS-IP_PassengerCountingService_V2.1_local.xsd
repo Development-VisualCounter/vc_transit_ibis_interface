@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Local completion of VDV's IBIS-IP_PassengerCountingService_V2.1.xsd.
+  The VDV schema declares the DataAccepted ack responses (StartCounting,
+  StopCounting, SetCounterData) only inside the operations <xs:group>, never as
+  global elements, so they cannot be validated as standalone documents.
+  This wrapper adds those global element declarations using the exact type the
+  VDV schema already assigns to them (DataAcceptedResponseStructure). No type or
+  constraint is altered; the official schema is included verbatim.
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified" attributeFormDefault="unqualified">
+    <xs:include schemaLocation="IBIS-IP_PassengerCountingService_V2.1.xsd"/>
+    <xs:element name="PassengerCountingService.StartCountingResponse" type="DataAcceptedResponseStructure"/>
+    <xs:element name="PassengerCountingService.StopCountingResponse" type="DataAcceptedResponseStructure"/>
+    <xs:element name="PassengerCountingService.SetCounterDataResponse" type="DataAcceptedResponseStructure"/>
+</xs:schema>

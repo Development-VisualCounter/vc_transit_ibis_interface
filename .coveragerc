@@ -1,0 +1,12 @@
+[run]
+source =
+    Config
+    Corehandler
+    InitService
+    Protocol
+    Utils
+
+[report]
+omit =
+    */test/*
+    */__init__.py
